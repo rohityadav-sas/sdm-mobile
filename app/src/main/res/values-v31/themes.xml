@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Splash" parent="Theme.LaunchBase">
+        <item name="android:windowSplashScreenBackground">@color/launch_surface</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+    </style>
+</resources>

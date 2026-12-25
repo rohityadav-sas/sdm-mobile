@@ -1,0 +1,67 @@
+<resources>
+    <style name="Theme.App" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#3555E9</item>
+        <item name="android:windowBackground">#F6F7FB</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F6F7FB</item>
+    </style>
+    <style name="Theme.Dark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#91A8FF</item>
+        <item name="android:windowBackground">#101217</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#101217</item>
+    </style>
+    <style name="Anim.Sheet" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/sheet_in</item>
+        <item name="android:windowExitAnimation">@anim/sheet_out</item>
+    </style>
+    <style name="Anim.Modal" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/modal_in</item>
+        <item name="android:windowExitAnimation">@anim/modal_out</item>
+    </style>
+    <style name="Anim.Menu" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/menu_in</item>
+        <item name="android:windowExitAnimation">@anim/menu_out</item>
+    </style>
+    <style name="Anim.Player" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/push_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/push_out_back</item>
+        <item name="android:activityCloseEnterAnimation">@anim/pop_in_back</item>
+        <item name="android:activityCloseExitAnimation">@anim/pop_out</item>
+    </style>
+    <style name="Theme.Player" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#91A8FF</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowAnimationStyle">@style/Anim.Player</item>
+    </style>
+    <color name="launch_surface">#F6F7FB</color>
+    <style name="Theme.LaunchBase" parent="Theme.App" />
+    <style name="Theme.Splash" parent="Theme.LaunchBase">
+        <item name="android:windowBackground">@drawable/launch</item>
+    </style>
+    <style name="Theme.Share" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:colorAccent">#3555E9</item>
+    </style>
+    <style name="Theme.Share.Dark" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:colorAccent">#91A8FF</item>
+    </style>
+</resources>

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">SDM</string>
+    <string name="media_count">Media %1$d</string>
+    <string name="filter_count">%1$s %2$d</string>
+    <string name="speed_unit">%1$s/s</string>
+    <string name="connection_count">%1$d</string>
+    <string name="percentage">%1$d%%</string>
+    <string name="use_clipboard">Paste link · %1$s</string>
+    <string name="wifi_only">Wi-Fi only</string>
+    <string name="download">Download</string>
+    <string name="manifest_hint">Stream · Select tracks before downloading</string>
+    <string name="choose_tracks">Choose tracks</string>
+    <string name="retry">Retry</string>
+    <string name="estimated_size">%1$s · ~%2$s</string>
+    <string name="format_size">%1$s · Size unknown</string>
+    <plurals name="selected_count"><item quantity="one">%1$d selected</item><item quantity="other">%1$d selected</item></plurals>
+    <plurals name="active_count"><item quantity="one">%1$d active download</item><item quantity="other">%1$d active downloads</item></plurals>
+</resources>

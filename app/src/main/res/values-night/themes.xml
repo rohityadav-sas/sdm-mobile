@@ -1,0 +1,4 @@
+<resources>
+    <color name="launch_surface">#101217</color>
+    <style name="Theme.LaunchBase" parent="Theme.Dark" />
+</resources>

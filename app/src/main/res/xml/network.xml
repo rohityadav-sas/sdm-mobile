@@ -1,0 +1,4 @@
+<network-security-config>
+    <!-- SDM supports user-supplied HTTP links, including local network file servers. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
