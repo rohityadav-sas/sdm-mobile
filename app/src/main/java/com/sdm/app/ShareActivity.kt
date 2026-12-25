@@ -82,6 +82,7 @@ class ShareActivity : Ui() {
     }
 
     @Deprecated("Legacy back handling for API 24+")
+    @android.annotation.SuppressLint("GestureBackNavigation")
     override fun onBackPressed() = closePopup()
 
     override fun onDestroy() {

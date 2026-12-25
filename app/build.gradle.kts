@@ -12,7 +12,7 @@ if (gradle.startParameter.taskNames.any { it.contains("release", ignoreCase = tr
     throw GradleException("Release signing is not configured. Run scripts/setup-keys.sh (Linux) or scripts\\setup-keys.ps1 (Windows) first.")
 }
 
-val appVersionName = providers.gradleProperty("sdm.version").orElse("1.0.0").get().trim()
+val appVersionName = providers.gradleProperty("sdm.version").get().trim()
 val versionParts = appVersionName.split('.').mapNotNull { it.toIntOrNull() }
 require(versionParts.size == 3 && versionParts.all { it >= 0 } && versionParts[1] < 100 && versionParts[2] < 100) {
     "sdm.version in gradle.properties must be X.Y.Z with Y,Z < 100 (got '$appVersionName')"
@@ -38,6 +38,7 @@ android {
             keyPassword = signingProperties.getProperty("keyPassword")
             enableV1Signing = false
             enableV2Signing = true
+            enableV3Signing = true
         }
     }
     buildTypes {
